@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Interno e Externo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h1>A minha primeira página</h1>
+  <p>Exemplo de JavaScript interno e externo.</p>
+  <script>
+    // Pede o nome ao utilizador através de uma caixa de diálogo
+    let nome = prompt("Qual é o teu nome?");
+
+    /* Escreve uma saudação diretamente no documento HTML
+       e mostra um alerta de boas-vindas */
+	   
+    document.write("<p>Olá, " + nome + "!</p>");
+	
+    alert("Bem-vindo à página!");
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
+
